@@ -52,8 +52,7 @@
     </nav>
 
     <main id="contenido">
-        <form action="/api/prestamos" method="post" enctype="multipart/form-data" name="solicitud-prestamo"
-            autocomplete="on">
+        <form name="solicitud-prestamo" autocomplete="on">
 
             <fieldset>
                 <legend>Datos del usuario</legend>
@@ -76,7 +75,9 @@
                 </p>
 
                 <label for="correo">Correo institucional *</label>
-                <input id="correo" name="correo" type="email" pattern="[a-zA-Z0-9._%+-]+@utp\.ac\.pa"
+                <input id="correo" name="correo" type="email"
+                    pattern="^[A-Za-z0-9._%+-]+@utp\.ac\.pa$"
+                    title="Use su correo institucional terminado en @utp.ac.pa (ejemplo: usuario@utp.ac.pa)."
                     aria-describedby="ayuda-correo" required>
                 <p id="ayuda-correo">
                     Ingrese su correo institucional válido.
